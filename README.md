@@ -56,7 +56,7 @@ cloud-resume-challenge/
 
 **LinkedIn:** https://www.linkedin.com/in/sakshi-repale-699b7a386?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
-**GitHub:** repalesakshi-debug
+**GitHub:** https://github.com/repalesakshi-debug
 
 **Email:** sakshirepale.sit.it@gamil.com
 
