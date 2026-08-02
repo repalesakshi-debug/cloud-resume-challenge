@@ -54,7 +54,7 @@ cloud-resume-challenge/
 
 ## 📬 Contact
 
-**LinkedIn:** linkedin.com/in/sakshi-repale-699b7a386
+**LinkedIn:** https://www.linkedin.com/in/sakshi-repale-699b7a386?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 **GitHub:** repalesakshi-debug
 
