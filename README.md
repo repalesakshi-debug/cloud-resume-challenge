@@ -51,9 +51,9 @@ AWS Services
 - AWS IAM
 - 
 Development Tools
--Git
--GitHub
--VS Cod
+- Git
+- GitHub
+- VS Cod
 
 ---
 
@@ -122,15 +122,15 @@ cloud-resume-challenge/
 
 Through this project, I gained practical knowledge of:
 
-Static website hosting using Amazon S3
-AWS Lambda
-API Gateway
-DynamoDB
-IAM roles and policies
-Serverless architecture
-Git and GitHub
-Cloud deployment
-AWS troubleshooting and testing
+- Static website hosting using Amazon S3
+- AWS Lambda
+- API Gateway
+- DynamoDB
+- IAM roles and policies
+- Serverless architecture
+- Git and GitHub
+- Cloud deployment
+- AWS troubleshooting and testing
 
 ## 📬 Contact
 
