@@ -77,6 +77,7 @@ Used to store and update the website visitor count.
 5. AWS IAM
 
 Used to securely control permissions for AWS services using IAM roles and policies.
+---
 
 👁️ Visitor Counter
 
@@ -95,12 +96,14 @@ Visitor Count
    ↓
 Website
 Every time the API is called, the Lambda function updates the visitor count stored in DynamoDB.
+---
 
 🔐 Security
 
 AWS IAM roles and permissions are used to follow the principle of least privilege.
 
 The Lambda function has permission to access only the required DynamoDB resource.
+---
 
 ## 📁 Project Structure
 
