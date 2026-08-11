@@ -39,19 +39,21 @@ The Cloud Resume Challenge is a cloud-based resume website that demonstrates my 
 ## 🛠️ Technologies Used
 
 Frontend
-HTML5
-CSS3
-JavaScript
+- HTML5
+- CSS3
+- JavaScript
+
 AWS Services
-Amazon S3
-AWS Lambda
-Amazon API Gateway
-Amazon DynamoDB
-AWS IAM
+- Amazon S3
+- AWS Lambda
+- Amazon API Gateway
+- Amazon DynamoDB
+- AWS IAM
+- 
 Development Tools
-Git
-GitHub
-VS Cod
+-Git
+-GitHub
+-VS Cod
 
 ---
 
