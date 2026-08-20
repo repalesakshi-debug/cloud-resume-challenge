@@ -80,7 +80,7 @@ Used to securely control permissions for AWS services using IAM roles and polici
 ---
 
 👁️ Visitor Counter
-
+```text
 The website contains a dynamic visitor counter.
 
 The flow is:
@@ -96,9 +96,11 @@ Visitor Count
    ↓
 Website
 Every time the API is called, the Lambda function updates the visitor count stored in DynamoDB.
+```
+
 ---
 
-🔐 Security
+##🔐 Security
 
 AWS IAM roles and permissions are used to follow the principle of least privilege.
 
